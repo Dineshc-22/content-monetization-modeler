@@ -159,6 +159,12 @@ streamlit run app.py
 - Model Comparison
 - Interactive Streamlit Dashboard
 - Revenue Prediction
+  
+---
+
+## 👨‍💻 Author
+
+**Data Science Student at GUVI**
 
 ---
 
